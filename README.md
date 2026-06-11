@@ -1,4 +1,4 @@
-# XOXOXO | Terminal Edition 🟩
+# XOXOXO | Terminal Edition
 
 A real-time, highly competitive Ultimate Tic-Tac-Toe web game featuring live ELO matchmaking, an interactive cosmetic economy, and a slick hacker-terminal aesthetic. 
 
@@ -6,7 +6,7 @@ A real-time, highly competitive Ultimate Tic-Tac-Toe web game featuring live ELO
 
 ---
 
-## 🚀 Features
+##  Features
 
 - **Ultimate Tic-Tac-Toe Engine:** Fully implemented logic for the 81-cell strategy game, including subgrid capture and forced-move mechanics.
 - **Real-Time Multiplayer:** Built on Firebase Realtime Database with robust transaction handling to prevent race conditions during simultaneous moves.
@@ -16,7 +16,7 @@ A real-time, highly competitive Ultimate Tic-Tac-Toe web game featuring live ELO
 - **Dynamic Audio System:** Features spatial UI sounds and dynamic Background Music that naturally increases its playback rate and pitch to ramp up intensity during active gameplay.
 - **PWA & Responsive:** Fully playable on both Desktop and Mobile browsers.
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 - **Frontend Framework:** React 18 (Vite)
 - **Styling:** Tailwind CSS + Vanilla CSS (for complex matrix rain and glitch animations)
@@ -24,7 +24,7 @@ A real-time, highly competitive Ultimate Tic-Tac-Toe web game featuring live ELO
 - **Authentication:** Firebase Auth (Anonymous & Google Provider)
 - **Hosting:** Firebase Hosting
 
-## 🧠 How to Play Ultimate Tic-Tac-Toe
+##  How to Play Ultimate Tic-Tac-Toe
 
 1. The game is played on a large 3x3 board, where each cell contains a smaller 3x3 subgrid.
 2. The first player can place their 'X' in any of the 81 cells.
@@ -32,7 +32,7 @@ A real-time, highly competitive Ultimate Tic-Tac-Toe web game featuring live ELO
 4. Win a subgrid by getting three-in-a-row inside it.
 5. Win the game by winning three subgrids in a row on the main board!
 
-## 💻 Local Development
+##  Local Development
 
 1. **Clone the repository:**
    ```bash
@@ -50,5 +50,5 @@ A real-time, highly competitive Ultimate Tic-Tac-Toe web game featuring live ELO
    npm run dev
    ```
 
-## 📄 License
+##  License
 This project is for educational and showcase purposes.
