@@ -1,0 +1,38 @@
+{
+  "rules": {
+    "artifacts": {
+      "xoxoxo": {
+        "public": {
+          "data": {
+            "lobby": {
+              ".read": "auth != null",
+              ".write": "auth != null"
+            },
+            "private_lobbies": {
+              ".read": "auth != null",
+              ".write": "auth != null"
+            },
+            "users": {
+              ".read": "auth != null",
+              "$uid": {
+                ".write": "auth != null && auth.uid === $uid"
+              }
+            },
+            "games": {
+              "$gameId": {
+                ".read": "auth != null && (data.child('players/X').val() === auth.uid || data.child('players/O').val() === auth.uid)",
+                ".write": "(!data.exists() && auth != null) || (data.exists() && !data.child('gameWinner').exists() && (data.child('players/X').val() === auth.uid || data.child('players/O').val() === auth.uid))"
+              }
+            },
+            "leaderboard": {
+              ".read": true,
+              "$uid": {
+                ".write": "auth != null && auth.uid === $uid"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
